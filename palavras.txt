@@ -1,0 +1,8 @@
+ab
+aabb
+abb
+aabbbb
+aaabbb
+aaabb
+b
+

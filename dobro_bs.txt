@@ -1,0 +1,6 @@
+q0
+qf
+q0;a;q0;Z;aaZ      
+q0;a;q0;a;aaa      
+q0;b;q0;a;E        
+q0;E;qf;Z;Z        
